@@ -19,7 +19,7 @@
             "open_issues": 5,
             "owner": "emacs-tw",
             "repo": "awesome-elisp",
-            "stars": 974,
+            "stars": 975,
             "topics": [
               "awesome-list",
               "emacs",
@@ -33,7 +33,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-24T16:08:54.019Z",
+    "last_updated": "2026-11-25T15:54:48.753Z",
     "original_repository_info": {
       "archived": false,
       "description": "🏵️ A curated list of Emacs Lisp development resources",
@@ -45,7 +45,7 @@
       "open_issues": 5,
       "owner": "emacs-tw",
       "repo": "awesome-elisp",
-      "stars": 974,
+      "stars": 975,
       "topics": [
         "awesome-list",
         "emacs",
